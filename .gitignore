@@ -73,3 +73,8 @@ vendor/
 *.swo
 .idea/
 .vscode/
+*.avi
+*.mp4
+
+*.avi
+*.mp4
